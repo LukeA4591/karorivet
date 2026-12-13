@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register Your Pet | Karori Vet Clinic</title>
+<meta name="description" content="Register your pet with Karori Vet Clinic or Island Bay Vet Clinic online.">
+<meta name="theme-color" content="#283352">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zilla+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="container">
+  <span class="hide-sm">Caring for Wellington pets since 1980</span>
+  <div>Karori <a href="tel:+6444763555">04 476 3555</a> &nbsp;·&nbsp; Island Bay <a href="tel:+6443836012">04 383 6012</a></div>
+</div></div>
+<header class="site-header"><div class="container">
+  <a class="logo" href="index.html" aria-label="Karori Vet Clinic home">
+    <span class="logo-mark"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span>
+    <span class="logo-text"><b>Karori Vet Clinic</b><small>&amp; Island Bay Vet Clinic</small></span>
+  </a>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <nav class="nav" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="team.html">Our Team</a></li><li><a href="services.html">Services</a></li><li><a href="history.html">Our History</a></li><li><a href="contact.html">Contact</a></li><li class="nav-cta"><a href="register.html" aria-current="page">Register your pet</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="container"><span class="eyebrow">New clients</span><h1>Register your pet</h1><p>Please fill in your pet’s details below and we’ll have everything ready for your first visit.</p></div></section>
+<section><div class="container" style="max-width:860px">
+<form class="form-card" data-endpoint="" data-success="Thanks! Your pet’s details have been sent to the clinic.">
+  <fieldset><legend>Your details</legend><div class="form-grid">
+    <div class="field"><label for="name">Name *</label><input id="name" name="Name" type="text" required></div><div class="field"><label for="email">Email *</label><input id="email" name="Email" type="email" required></div>
+    <div class="field"><label for="phone">Phone number *</label><input id="phone" name="Phone number" type="tel" required></div><div class="field"><label for="clinic">Preferred clinic</label><select id="clinic" name="Preferred clinic"><option value="">Please select</option><option>Karori Vet Clinic</option><option>Island Bay Vet Clinic</option></select></div>
+    <div class="field full"><label for="address">Address</label><textarea id="address" name="Address"></textarea></div>
+  </div></fieldset>
+  <fieldset><legend>Your pet</legend><div class="form-grid">
+    <div class="field"><label for="petname">Your pet’s name *</label><input id="petname" name="Your pet’s name" type="text" required></div><div class="field"><label for="dob">Pet’s date of birth</label><input id="dob" name="Pet’s date of birth" type="date"></div>
+    <div class="field"><label for="type">Type of animal</label><input id="type" name="Type of animal" type="text"></div><div class="field"><label for="breed">Breed</label><input id="breed" name="Breed" type="text"></div>
+    <div class="field"><label for="colour">Colour</label><input id="colour" name="Colour" type="text"></div><div class="field"><label for="sex">Sex</label><select id="sex" name="Sex"><option value="">Please select</option><option>Male</option><option>Female</option></select></div>
+    <div class="field"><label for="desexed">Is your pet desexed?</label><select id="desexed" name="Is your pet desexed?"><option value="">Please select</option><option>Yes</option><option>No</option><option>Not sure</option></select></div><div class="field"><label for="vacc">Last vaccination date</label><input id="vacc" name="Last vaccination date" type="date"></div>
+    <div class="field full"><label for="records">Would you like us to request records from another clinic?</label><textarea id="records" name="Would you like us to request records from another clinic?"></textarea></div>
+  </div></fieldset>
+  <div class="notice"><strong>Important notes:</strong> Critically ill patients MUST and WILL take priority over non-critically ill cases. Every effort will be made to contact you for approval of cost of treatment; however, if you cannot be reached, the veterinarian on duty will take the course of action best for your pet. We operate a “Pay as You Go” system and payment will be expected at the completion of consultation or discharge of your animal. Fees incurred for collection of monies owing will be the responsibility of the above named person. We accept cash, cheque, Visa or Mastercard. Under the terms of the Privacy Act, the information contained in this form will not be used for any other purpose than that for which it has been collected.</div>
+  <label class="check"><input type="checkbox" name="Agreed to terms" value="Yes" required> By ticking this box you agree to these terms and conditions *</label>
+  <button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.8 1.1A2.9 2.9 0 0 0 5 18a3 3 0 0 1 0-6 5 5 0 0 1 4-2z"/></svg> Register my pet</button>
+  <div class="form-msg" role="status"></div>
+</form>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container">
+  <div class="foot-grid">
+    <div>
+      <div class="logo" style="margin-bottom:1rem"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span><span class="logo-text"><b>Karori Vet Clinic</b><small>&amp; Island Bay Vet Clinic</small></span></div>
+      <p>Comprehensive medical, surgical and dental care for companion animals in Wellington.</p>
+      <a class="social" href="https://www.facebook.com/karorivetclinic/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg> Follow us on Facebook</a>
+    </div>
+    <div>
+      <h4>Karori Vet Clinic</h4>
+      <ul><li><a href="tel:+6444763555">04 476 3555</a></li><li>20 Parkvale Road, Karori<br>Wellington 6021</li><li>Mon–Fri 8am–7.30pm<br>Sat–Sun 9am–6pm</li></ul>
+    </div>
+    <div>
+      <h4>Island Bay Vet Clinic</h4>
+      <ul><li><a href="tel:+6443836012">04 383 6012</a></li><li>18 Medway Street, Island Bay<br>Wellington 6023</li><li>Mon 8am–6.30pm<br>Tue–Thu 8am–7pm<br>Fri 8am–5.30pm · Sat 9am–12pm</li></ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="team.html">Our Team</a></li><li><a href="services.html">Services</a></li><li><a href="history.html">Our History</a></li><li><a href="contact.html">Contact</a></li><li><a href="register.html">Register your pet</a></li></ul>
+    </div>
+  </div>
+  <div class="foot-bottom"><span>© <span id="year">2026</span> Karori Vet Clinic. All rights reserved.</span><span>Please call for an appointment.</span></div>
+</div></footer>
+<div class="callbar"><a href="tel:+6444763555">Call Karori</a><a href="tel:+6443836012">Call Island Bay</a></div>
+<script src="js/main.js"></script>
+</body>
+</html>
